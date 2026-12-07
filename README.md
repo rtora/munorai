@@ -1,5 +1,7 @@
 # Munorai
 
+[![mcptry](https://mcptry.com/badge/com.munorai/munorai)](https://mcptry.com/servers/com.munorai/munorai)
+
 **Supercharge the AI you already use.**
 
 Greener. Better.<br>
