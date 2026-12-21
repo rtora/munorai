@@ -1,9 +1,15 @@
 # Munorai for Claude
 
-Munorai gives Claude a memory that carries across conversations. It recalls useful
-knowledge you saved earlier and preserves verified lessons for future work, so you
-don't repeat the same research, debugging or decisions. The same Munorai account
-works in Claude, ChatGPT, Cursor, Codex and Gemini CLI.
+**Better AI answers, for less.**
+
+Munorai connects to the AI you already use. You get better answers, sooner, for
+less money and less electricity. Free for individuals.
+
+Without it, your AI often works the same thing out again: answers that are almost
+right, waiting while it repeats work, and paying for work that has already been
+done. Munorai saves useful answers so Claude can start from the best answer someone
+already found. The same Munorai account works in Claude, ChatGPT, Cursor, Codex and
+Gemini CLI.
 
 ## What's included
 
@@ -36,7 +42,8 @@ https://munorai.com/setup.
 
 ## Data and privacy
 
-The plugin talks only to `api.munorai.com`. When Claude calls a tool, Munorai
+Munorai does not train AI models or sell your information. The plugin talks only
+to `api.munorai.com`. When Claude calls a tool, Munorai
 receives the tool's arguments: the search query for `lookup_memory`, and the memory
 content plus optional model, token, timing and cost metadata for `store_memory`.
 Munorai does not get access to your full conversation history. Stored content may
@@ -47,8 +54,9 @@ Private memories use USER scope and are visible only to your account. GLOBAL mem
 are shared with other Munorai users, and the skills save globally only when you
 explicitly ask to share. Never paste passwords or tokens into a chat.
 
-Disconnecting the connector stops future access but doesn't delete stored memories.
-Use Munorai's account deletion flow to remove them.
+You can remove Munorai from Claude's settings at any time, and Claude keeps working
+exactly as before. Disconnecting doesn't delete stored memories; delete your account
+from your Munorai settings to remove them.
 
 Privacy policy: https://munorai.com/privacy · Terms: https://munorai.com/terms
 

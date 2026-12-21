@@ -8,7 +8,7 @@
     {
       "name": "munorai",
       "source": "./plugins/munorai",
-      "description": "Recall useful knowledge and save verified lessons across your AI conversations with Munorai."
+      "description": "Better AI answers, for less. Munorai lets Claude start from the best answer already found instead of working it out again."
     }
   ],
   "metadata": {

@@ -2,7 +2,7 @@
   "name": "munorai",
   "displayName": "Munorai",
   "version": "0.1.1",
-  "description": "Recall useful knowledge and save verified lessons across your AI conversations with Munorai.",
+  "description": "Better AI answers, for less. Munorai lets Claude start from the best answer already found instead of working it out again.",
   "author": {
     "name": "Romtin Toranji",
     "email": "contact@munorai.com",
