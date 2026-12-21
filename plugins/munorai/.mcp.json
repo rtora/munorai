@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "munorai": { "type": "http", "url": "https://api.munorai.com/mcp" }
+  }
+}
