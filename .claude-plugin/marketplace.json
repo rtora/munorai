@@ -1,0 +1,17 @@
+{
+  "name": "munorai",
+  "owner": {
+    "name": "Romtin Toranji",
+    "email": "contact@munorai.com"
+  },
+  "plugins": [
+    {
+      "name": "munorai",
+      "source": "./plugins/munorai",
+      "description": "Better AI answers, for less. Munorai lets Claude start from the best answer already found instead of working it out again."
+    }
+  ],
+  "metadata": {
+    "description": "Munorai's plugin for Claude: memory that carries across conversations."
+  }
+}

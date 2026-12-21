@@ -1,0 +1,24 @@
+{
+  "name": "munorai",
+  "displayName": "Munorai",
+  "version": "0.1.1",
+  "description": "Better AI answers, for less. Munorai lets Claude start from the best answer already found instead of working it out again.",
+  "author": {
+    "name": "Romtin Toranji",
+    "email": "contact@munorai.com",
+    "url": "https://munorai.com"
+  },
+  "homepage": "https://munorai.com",
+  "repository": "https://github.com/rtora/munorai",
+  "keywords": [
+    "memory",
+    "knowledge",
+    "productivity"
+  ],
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://munorai.com/setup",
+  "supportUrl": "https://munorai.com/support",
+  "privacyPolicyUrl": "https://munorai.com/privacy",
+  "termsOfServiceUrl": "https://munorai.com/terms",
+  "license": "MIT"
+}
