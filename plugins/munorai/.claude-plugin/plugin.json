@@ -15,7 +15,7 @@
     "knowledge",
     "productivity"
   ],
-  "icon": "./assets/icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://munorai.com/setup",
   "supportUrl": "https://munorai.com/support",
   "privacyPolicyUrl": "https://munorai.com/privacy",
