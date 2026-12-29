@@ -5,7 +5,7 @@ description: Recall relevant Munorai knowledge for substantial tasks and preserv
 
 Use the connected Munorai `lookup_memory` and `store_memory` tools. Tool names may
 have a host-specific namespace. Follow the live tool schemas; use the authenticated
-connection, without asking the user to paste credentials.
+connection, without asking the user to paste passwords or keys.
 
 ## Recall
 
@@ -25,7 +25,7 @@ After substantial work establishes a reusable result, capture a concise lesson w
 the user's directions and host permissions allow it. Do not ask the user to manage
 routine capture. Store privately with `scope: USER` by default. Use `GLOBAL` only
 when the user explicitly wants that knowledge shared and it is suitable for others.
-Never upload credentials, raw transcripts or unnecessary personal information.
+Never upload passwords, keys or other secrets, raw transcripts or unnecessary personal information.
 
 Record the problem, successful procedure, applicability and verification evidence.
 Distinguish a proposal from a tested result. Read the store response before claiming
