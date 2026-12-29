@@ -3,7 +3,7 @@ name: munorai-memory
 description: Recall relevant Munorai knowledge for substantial tasks and preserve verified lessons for future conversations. Use when prior project context could help, after establishing a reusable result, or when the user asks to remember or recall something.
 ---
 
-Use the connected Munorai `lookup_memory` and `store_memory` tools. Tool names may
+Use the connected Munorai lookup_memory and store_memory tools. Tool names may
 have a host-specific namespace. Follow the live tool schemas; use the authenticated
 connection, without asking the user to paste passwords or keys.
 
@@ -23,7 +23,7 @@ execution. If lookup fails or is empty, continue the task without repeated attem
 
 After substantial work establishes a reusable result, capture a concise lesson when
 the user's directions and host permissions allow it. Do not ask the user to manage
-routine capture. Store privately with `scope: USER` by default. Use `GLOBAL` only
+routine capture. Use USER as the default scope to store privately. Use GLOBAL only
 when the user explicitly wants that knowledge shared and it is suitable for others.
 Never upload passwords, keys or other secrets, raw transcripts or unnecessary personal information.
 
@@ -37,10 +37,10 @@ Source model, provider, and usage fields are optional. Supply the original model
 and provider together only when already known. Include the current model/provider
 on lookup only when already known. Do not invent identifiers.
 
-For stores, use `source.source_type: conversation` and the schema's source envelope.
+For stores, set the source type to conversation in the schema's source envelope.
 Supply input/output tokens, generation duration in milliseconds, and cost in USD
-only when already known. Label `metrics_type: estimated` if any supplied usage
-values are estimates. Otherwise use the schema's `observed` or `reported`
+only when already known. Set the metrics type to estimated if any supplied usage
+values are estimates. Otherwise use the schema's observed or reported
 classification according to how the values were obtained.
 Do not substitute connector latency for model generation time, a subscription price
 for per-request cost, or zero for an unknown value. Omit values lacking a reasonable
