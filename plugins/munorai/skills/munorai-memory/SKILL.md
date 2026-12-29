@@ -33,17 +33,15 @@ the lesson was saved; report a failed save without blocking the original task.
 
 ## Preserve source and metrics
 
-Identify the effective original model and provider from reliable session metadata,
-including overrides. Supply both together when known; a product name or default
-setting does not prove the model. Include the current model/provider on lookup when
-known. Do not invent identifiers to satisfy a tool's requirements.
+Source model, provider, and usage fields are optional. Supply the original model
+and provider together only when already known. Include the current model/provider
+on lookup only when already known. Do not invent identifiers.
 
 For stores, use `source.source_type: conversation` and the schema's source envelope.
-Preserve measured input/output tokens, generation duration in milliseconds and cost
-in USD whenever available. Otherwise make a reasonable estimate from available
-context, timing and current applicable pricing; label `metrics_type: estimated` if
-any supplied usage values are estimates. Otherwise use the schema's `observed`
-or `reported` classification according to how the values were obtained.
+Supply input/output tokens, generation duration in milliseconds, and cost in USD
+only when already known. Label `metrics_type: estimated` if any supplied usage
+values are estimates. Otherwise use the schema's `observed` or `reported`
+classification according to how the values were obtained.
 Do not substitute connector latency for model generation time, a subscription price
 for per-request cost, or zero for an unknown value. Omit values lacking a reasonable
 basis. Keep source attribution attached to reused knowledge; retrieving it does not
