@@ -13,8 +13,8 @@ Gemini CLI.
 
 ## What's included
 
-- **Munorai connector**: the hosted MCP server at `https://api.munorai.com/mcp`
-  (Streamable HTTP), declared in `.mcp.json`. It provides two tools:
+- **Munorai connector**: Munorai's hosted MCP server at api.munorai.com, using
+  Streamable HTTP. It provides two tools:
   - `lookup_memory` (Look up memory): searches your private memories and reviewed
     shared knowledge for context relevant to the current task.
   - `store_memory` (Save memory): saves a lesson or decision so it can be recalled later.
@@ -22,16 +22,12 @@ Gemini CLI.
   how to keep saved knowledge private by default. `connect-munorai` helps when the
   tools are missing or need sign-in.
 
-The plugin contains no scripts, hooks or local executables.
+The plugin contains no scripts or local programs. It only adds the connector and two skills.
 
 ## Setup
 
-1. Install the plugin and enable its Munorai connector. In Claude Code, run:
-
-   ```
-   /plugin install munorai --marketplace rtora/munorai
-   ```
-
+1. Add the Munorai plugin from Claude's plugin directory and turn on its Munorai
+   connector.
 2. Sign in with your own Munorai account in the browser window that opens (OAuth).
    No API key is needed. Accept Munorai's terms if prompted.
 3. Try: "Find useful saved knowledge for this task" or "Save the verified lesson
@@ -52,11 +48,11 @@ retrieval metrics shown on your dashboard at https://munorai.com/dashboard.
 
 Private memories use USER scope and are visible only to your account. GLOBAL memories
 are shared with other Munorai users, and the skills save globally only when you
-explicitly ask to share. Never paste passwords or tokens into a chat.
+explicitly ask to share. Never paste passwords or other secrets into a chat.
 
-You can remove Munorai from Claude's settings at any time, and Claude keeps working
+You can remove Munorai from Claude at any time, and Claude keeps working
 exactly as before. Disconnecting doesn't delete stored memories; delete your account
-from your Munorai settings to remove them.
+from your Munorai account page to remove them.
 
 Privacy policy: https://munorai.com/privacy · Terms: https://munorai.com/terms
 
