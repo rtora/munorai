@@ -1,11 +1,10 @@
 {
   "name": "munorai",
   "displayName": "Munorai",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "description": "Better AI answers, for less. Munorai lets Claude start from the best answer already found instead of working it out again.",
   "author": {
     "name": "Romtin Toranji",
-    "email": "contact@munorai.com",
     "url": "https://munorai.com"
   },
   "homepage": "https://munorai.com",
