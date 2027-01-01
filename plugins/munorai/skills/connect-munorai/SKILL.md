@@ -3,7 +3,7 @@ name: connect-munorai
 description: Check a newly added Munorai connection or help when Munorai tools are missing or require sign-in.
 ---
 
-Check whether the connected `lookup_memory` and `store_memory` tools are available.
+Check whether the connected Munorai tools for looking up and saving memories are available.
 If sign-in or terms acceptance is required, point the user to the
 [Munorai setup guide](https://munorai.com/setup). Do not ask for passwords,
 keys or other secrets in the conversation.

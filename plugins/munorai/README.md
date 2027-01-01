@@ -11,14 +11,14 @@ done. Munorai saves useful answers so Claude can start from the best answer some
 already found. The same Munorai account works in Claude, ChatGPT, Cursor, Codex and
 the Gemini terminal client.
 
-## What's included
+## What the plugin includes
 
 - **Munorai connector**: Munorai's hosted MCP service provides two tools:
-  - `lookup_memory` (Look up memory): searches your private memories and reviewed
+  - Look up memory: searches your private memories and reviewed
     shared knowledge for context relevant to the current task.
-  - `store_memory` (Save memory): saves a lesson or decision so it can be recalled later.
-- **Skills**: `munorai-memory` tells Claude when recall and capture are useful and
-  how to keep saved knowledge private by default. `connect-munorai` helps when the
+  - Save memory: saves a lesson or decision so it can be recalled later.
+- **Skills**: the Munorai memory skill tells Claude when recall and capture are useful and
+  how to keep saved knowledge private by default. The Connect Munorai skill helps when the
   tools are missing or need sign-in.
 
 The plugin contains no scripts or local programs. It only adds the connector and two skills.
@@ -35,22 +35,22 @@ to save a verified lesson from the conversation privately.
 
 Munorai does not train AI models or sell your information. The plugin connects
 only to the hosted Munorai service. When Claude calls a tool, Munorai
-receives the tool's arguments: the search query for `lookup_memory`, and the memory
-content plus optional model, token, timing and cost metadata for `store_memory`.
+receives the tool's arguments: the search query when looking up memories, and the memory
+content plus optional model, token, timing and cost details when saving one.
 Munorai does not get access to your full conversation history. Stored content may
 be sent to OpenRouter for review or metadata enrichment. Each lookup also records
 retrieval metrics shown on your [dashboard](https://munorai.com/dashboard).
 
-Private memories use USER scope and are visible only to your account. GLOBAL memories
-are shared with other Munorai users, and the skills save globally only when you
+Private memories are visible only to your account. Shared memories
+can be seen by other Munorai users, and the skills save globally only when you
 explicitly ask to share. Never paste passwords or other secrets into a chat.
 
 You can remove Munorai from Claude at any time, and Claude keeps working
 exactly as before. Disconnecting doesn't delete stored memories; delete your account
 from your Munorai account page to remove them.
 
-[Privacy policy](https://munorai.com/privacy) · [Terms](https://munorai.com/terms)
+Read the [privacy policy](https://munorai.com/privacy) and [terms](https://munorai.com/terms).
 
 ## Support
 
-[Munorai support](https://munorai.com/support) · contact@munorai.com
+Get help from [Munorai support](https://munorai.com/support).
